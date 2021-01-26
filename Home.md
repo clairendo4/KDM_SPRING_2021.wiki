@@ -1,3 +1,4 @@
+![](https://github.com/clairendo4/KDM_SPRING_2021/tree/main/screenshots)
 WHAT I LEARNED IN THIS ICP
 In this ICP, I learned about the fundamentals of big data and how it is made up of structured and unstructured data
 i also learned the differences between them. Moreso, this icp was focusing on some few data analytics tasks applied to a text
@@ -10,8 +11,6 @@ Lexicon Normalization(stemming and lemmatization): this is another way of reduci
 stop words: stop words  are words like am, are, is a , an , the etc and this words are referred to as noise in a text so 
 removing them may improve on your analysis. For this icp i identified stop words in my text and filtered out my list of tokens from the stop words identified
 
-POS Tagging: i used this to identify the grammatical group of a given word like noun,pronoun, verb etc based on the context
+POS Tagging: I used this to identify the grammatical group of a given word like noun,pronoun, verb etc based on the context
 LINK TO YOUTUBE VIDEO
 https://youtu.be/LfO9rc9bLgo
-LINK TO SCREENSHOTS
-KDM ICP1.docx
