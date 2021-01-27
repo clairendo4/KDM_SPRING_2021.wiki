@@ -13,5 +13,5 @@ frequency distribution.
 3) percentage of a specific word occupied in the text and a list of distinct words in the text
 
 
-LINK TO YOUTUBE VIDEO
-https://youtu.be/LfO9rc9bLgo
+LINK TO YVIDEO
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6c7a427a-3b3e-4c84-92f4-acbd01339487
