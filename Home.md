@@ -1,4 +1,4 @@
-![](https://github.com/clairendo4/KDM_SPRING_2021/tree/main/screenshots)
+![](https://github.com/clairendo4/KDM_SPRING_2021/tree/main/icp1screenshots)
 WHAT I LEARNED IN THIS ICP
 In this ICP, I learned about the fundamentals of big data and how it is made up of structured and unstructured data
 i also learned the differences between them. Moreso, this icp was focusing on some few preprocessing techniques like tokenization as well as some
